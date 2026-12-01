@@ -812,21 +812,21 @@
     },
     "mirrors/627c8519776a4a58-bilibili.json.js": {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.json.js",
-      "sha256": "2dd3fdb3a699b3646ed2bb549b028403e0024f09ab6827cf8959bdb0bbff6cb6",
+      "sha256": "edddddb4948fe54e587aaf30dfabbfcbe2139b39575aa2f30b65c705f5dc1692",
       "modules": [
         "bilibili"
       ]
     },
     "mirrors/b11e1109b63ffbe6-bilibili.protobuf.request.js": {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.request.js",
-      "sha256": "d02b96784a83697a73898774a00070482bb2d34e806a167ca6f21dd377b48285",
+      "sha256": "8e183a738f1e3364f9e20e018d068e095f8a0f1cf2f26c5eeb57bc31534c1c78",
       "modules": [
         "bilibili"
       ]
     },
     "mirrors/d8856a08f43970a3-bilibili.protobuf.response.js": {
       "url": "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.response.js",
-      "sha256": "93a77434ed67c63f4af2b62c70a8e490e260ba14b5bfb46a4b346d560f6090ac",
+      "sha256": "4f5ec0551093012f55f5b37345c735a2bc66f3edd3ef80e933f75e22b066161f",
       "modules": [
         "bilibili"
       ]
